@@ -1,3 +1,5 @@
 # Hello world
 
-i study in Netology
+I study in Netology
+
+14.06.2026
